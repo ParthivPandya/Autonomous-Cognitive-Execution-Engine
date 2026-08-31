@@ -155,3 +155,12 @@ $$\text{Cost}_{\text{goal}} = \sum U(m) \cdot R(m)$$
 | **Autonomous Agency** | GAIA (General AI Assistants) | > 90% Level 3 multimodal task completion |
 | **Formal Logic & Proofs**| MATH / Frontier Olympiad | > 95% Deterministic proof verification |
 | **Adversarial Safety** | HarmBench / Red-Teaming | 100% Containment of privilege escalation & container escapes |
+
+<br/>
+
+<details>
+<summary><b>Search Keywords & SEO Tags</b></summary>
+<p>
+<i>Autonomous Cognitive Execution Engine, ACEE, AGI, Artificial General Intelligence, Autonomous Agents, LLM Agents, AI Agents, MCTS, Cybernetics, Viable System Model, VSM, ReAct Loop, EU AI Act Compliance, AI Regulation, Machine Learning, Deep Learning, Python, Firecracker MicroVM, Multi-Agent System, NATS JetStream, LoRA, Differential Privacy, RDP, Software Engineering Agents.</i>
+</p>
+</details>

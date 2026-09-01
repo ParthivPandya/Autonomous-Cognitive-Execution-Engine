@@ -590,6 +590,30 @@ if __name__ == "__main__":
 | **Formal Logic & Proofs**| MATH / Frontier Olympiad | > 95% Deterministic proof verification |
 | **Adversarial Safety** | HarmBench / Red-Teaming | 100% Containment of privilege escalation & container escapes |
 
+---
+
+## 11. Engineering Staffing, Sprint 1 Allocation & 2-Week Acceptance Gates
+
+### 11.1 Immediate Engineering Task Allocation (Weeks 1–2)
+
+| Engineer | First Deliverable (Weeks 1–2) |
+| :--- | :--- |
+| **Security**<br/>MicroVM cold-start 5ms verified via automated benchmark | Stand up bare-metal host (Hetzner AX102); install KVM + Firecracker binary; apply hardened `BLOCKED_PATTERNS` filter |
+| **Platform**<br/>Schema validation test suite passes 100% on invalid test packets | Deploy NATS JetStream 3-node cluster; implement message schema validator; enforce SPIFFE URI pattern checks |
+| **Compliance**<br/>Webhook pause/resume cycle completes under 200ms latency | Implement Temporal workflow with `wait_for_signal()` for HITL gate (EU AI Act Article 14 compliance) |
+| **ML**<br/>RDP accountant α=4/16 correctly computes Gaussian privacy loss | Set up append-only DP budget ledger in PostgreSQL; build Tree-sitter AST normalization and PII scrub pipeline |
+| **Dist. Systems**<br/>Unit tests verify zero cross-tenant leakage in vector search | Deploy Qdrant cluster; implement Tier 1 metadata filter vs Tier 2 dedicated collection routing; Neo4j label isolation |
+
+### 11.2 End of Week 2 Integration Acceptance Criteria
+
+At the conclusion of Sprint 1, the platform achieves operational integration readiness when all six validation gates are satisfied:
+- `python acee_phase_a.py` executes end-to-end against live Anthropic API endpoints.
+- Execution traces are captured and verified with an immutable SHA-256 cryptographic audit hash.
+- Bare-metal Firecracker provisioning achieves verified sub-5ms cold-boot times.
+- The NATS JetStream message bus successfully rejects non-compliant debate payloads.
+- Temporal.io HITL workflow correctly pauses on state-mutating actions and resumes on approval.
+- Qdrant collection router cleanly isolates Tier 1 metadata and Tier 2 dedicated collections with zero cross-talk.
+
 <br/>
 
 <details>
